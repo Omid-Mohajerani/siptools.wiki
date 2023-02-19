@@ -1,1 +1,3 @@
-How to install SIPP from source code? 
+```
+sudo apt install build-essential libncurses-dev libssl-dev libpcap-dev libnet1 lksctp-tools
+```
