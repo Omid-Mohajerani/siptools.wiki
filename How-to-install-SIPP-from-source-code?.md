@@ -9,3 +9,7 @@ tar -xvf sipp-3.6.1.tar.gz
 cd sipp-3.6.1/ 
 
 ```
+
+```
+cmake . -DUSE_SSL=1 -DUSE_PCAP=1 -DUSE_SCTP=1
+```
