@@ -1,6 +1,9 @@
+## Install Pre-requisites
+
 ```
 sudo apt install build-essential libncurses-dev libssl-dev libpcap-dev libnet1 lksctp-tools libsctp-dev
 ```
+## Download sipp source code and extract it.
 
 ```
 cd /usr/local/src/
@@ -9,6 +12,7 @@ tar -xvf sipp-3.6.1.tar.gz
 cd sipp-3.6.1/ 
 
 ```
+Compile with TLS, PCAP Play and SCTP support.
 
 ```
 cmake . -DUSE_SSL=1 -DUSE_PCAP=1 -DUSE_SCTP=1
