@@ -12,7 +12,7 @@ tar -xvf sipp-3.6.1.tar.gz
 cd sipp-3.6.1/ 
 
 ```
-Compile with TLS, PCAP Play and SCTP support.
+## Compile with TLS, PCAP Play and SCTP support.
 
 ```
 cmake . -DUSE_SSL=1 -DUSE_PCAP=1 -DUSE_SCTP=1
