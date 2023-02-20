@@ -1,7 +1,7 @@
 ```
-./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 10 
+./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6
 ```
-Send 10 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds after Answer and then hangup (send BYE)
+Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds after Answer and then hangup (send BYE)
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
 | -sd                              |Use a default scenario embedded in sipp |
