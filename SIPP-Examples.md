@@ -1,3 +1,15 @@
+Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds after Answer and then hangup (send BYE)
+|      option                      | Description                   |
+|:--------------------------------:|:----------------------------|
+| -sd                              |Use a default scenario embedded in sipp |
+| -d                              |Controls the length of calls. More precisely, this controls the duration of 'pause' instructions in the scenario, if they do not have a 'milliseconds' section. Default value is 0 and default unit is milliseconds|
+| -s                             |Set the username part of the request URI. Default is 'service'. |
+| -m                              |Stop the test and exit when 'calls' calls are processed |
+
+
+***
+
+
 Send 6 Call (INVITE) to 1001@108.61.211.191 with rate of 2 calls in 1 second ( at 5000 ms and 10000 ms it generates call)  - After Call answered pause for 20000 ms and Hangup (BYE)
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2
@@ -5,10 +17,6 @@ Send 6 Call (INVITE) to 1001@108.61.211.191 with rate of 2 calls in 1 second ( a
 
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
-| -sd                              |Use a default scenario embedded in sipp |
-| -d                              |Controls the length of calls. More precisely, this controls the duration of 'pause' instructions in the scenario, if they do not have a 'milliseconds' section. Default value is 0 and default unit is milliseconds|
-| -s                             |Set the username part of the request URI. Default is 'service'. |
-| -m                              |Stop the test and exit when 'calls' calls are processed |
 | -r                              | Set the call rate (in calls per seconds).  | 
 
 ***
