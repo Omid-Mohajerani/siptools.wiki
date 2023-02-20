@@ -6,12 +6,10 @@
 |:--------------------------------:|:----------------------------|
 | -sd                              |Use a default scenario embedded in sipp |
 | -d                              |Controls the length of calls. More precisely, this controls the duration of 'pause' instructions in the scenario, if they do not have a 'milliseconds' section. Default value is 0 and default unit is milliseconds|
+| -s                             |Set the username part of the request URI. Default is 'service'. |
+| -l                              | Set the maximum number of simultaneous calls. Once this limit is reached,traffic is decreased until the number of open calls goes down. Default: (3 * call_duration (s) * rate).|
+                      
 
 
                       
-
--s = Set the username part of the request URI. Default is 'service'.
-
--l =  Set the maximum number of simultaneous calls. Once this limit is reached,
-                      traffic is decreased until the number of open calls goes down. Default:
-                        (3 * call_duration (s) * rate).
+                        
