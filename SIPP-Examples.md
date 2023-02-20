@@ -1,4 +1,4 @@
-## Example 1:
+## Example 1: Using the default UAC to send calls
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6
 ```
@@ -13,7 +13,7 @@ Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds a
 ![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP01.png?raw=true)
 
 ***
-## Example 2:
+## Example 2: Using the default UAC to send calls with rate limit
 Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls **in 10 seconds**  - After the Call answered pause for 20000 ms and Hangup (BYE)
 
 (target will get a call every 5 seconds)
