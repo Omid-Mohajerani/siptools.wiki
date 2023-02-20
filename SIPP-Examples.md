@@ -9,6 +9,7 @@ Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds a
 | -s                             |Set the username part of the request URI. Default is 'service'. |
 | -m                              |Stop the test and exit when 'calls' calls are processed |
 
+![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP01.png?raw=true)
 
 ***
 
