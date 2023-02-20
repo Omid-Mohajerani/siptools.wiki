@@ -9,8 +9,7 @@ Send 6 Call (INVITE) to 1001@108.61.211.191 with rate limit of 2 (-l 2 ) calls p
 | -d                              |Controls the length of calls. More precisely, this controls the duration of 'pause' instructions in the scenario, if they do not have a 'milliseconds' section. Default value is 0 and default unit is milliseconds|
 | -s                             |Set the username part of the request URI. Default is 'service'. |
 | -m                              |Stop the test and exit when 'calls' calls are processed |
-| -r                              | Set the call rate (in calls per seconds).  This value can bechanged during
-                      test by pressing '+', '_', '*' or '/'. Default is 10.|
+| -r                              | Set the call rate (in calls per seconds).  This value can bechanged during |test by pressing '+', '_', '*' or '/'. Default is 10.| 
 
                       
 
