@@ -11,7 +11,13 @@ Send 6 Call (INVITE) to 1001@108.61.211.191 with rate limit of 2 calls per secon
 | -m                              |Stop the test and exit when 'calls' calls are processed |
 | -r                              | Set the call rate (in calls per seconds).  | 
 
-                      
+***
+
+sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp
+
+|      option                      | Description                   |
+|:--------------------------------:|:----------------------------|
+| -sd                              |Specify the rate period for the call rate.  Default is 1 second and default unit is milliseconds.  This allows you to have n calls every m milliseconds |
 
 
                       
