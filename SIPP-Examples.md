@@ -26,6 +26,6 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 | -r                              | Set the call rate (in calls per seconds).  | 
 | -rp                              |Specify the rate period for the call rate.  The default is 1 second and the default unit is milliseconds.  This allows you to have n calls every m milliseconds |
 
-
+![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP02.png?raw=true)
                       
                         
