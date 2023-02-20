@@ -1,4 +1,4 @@
-## Example 1
+## Example 1:
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6
 ```
@@ -13,27 +13,17 @@ Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds a
 ![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP01.png?raw=true)
 
 ***
+## Example 2:
+Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls **in 10 seconds**  - After the Call answered pause for 20000 ms and Hangup (BYE)
 
 
-Send 6 Call (INVITE) to 1001@108.61.211.191 with rate of 2 calls in 1 second ( at 5000 ms and 10000 ms it generates call)  - After Call answered pause for 20000 ms and Hangup (BYE)
-```
-./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2
-```
-
-|      option                      | Description                   |
-|:--------------------------------:|:----------------------------|
-| -r                              | Set the call rate (in calls per seconds).  | 
-
-***
-Send 6 Call (INVITE) to 1001@108.61.211.191 with rate limit of 2 concurrent calls **in 10 second**  - After Call answered pause for 20000 ms and Hangup (BYE)
-
-It sends call in Second 5 and second 10 to ensure we have 2 call in a time period of 10 seconds. 
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000
 ```
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
-| -sd                              |Specify the rate period for the call rate.  Default is 1 second and default unit is milliseconds.  This allows you to have n calls every m milliseconds |
+| -r                              | Set the call rate (in calls per seconds).  | 
+| -rp                              |Specify the rate period for the call rate.  The default is 1 second and the default unit is milliseconds.  This allows you to have n calls every m milliseconds |
 
 
                       
