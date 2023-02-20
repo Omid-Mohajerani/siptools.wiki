@@ -16,6 +16,7 @@ Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds a
 ## Example 2:
 Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls **in 10 seconds**  - After the Call answered pause for 20000 ms and Hangup (BYE)
 
+(target will get a call every 5 seconds)
 
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000
