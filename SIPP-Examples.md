@@ -1,4 +1,4 @@
-Send 6 Call (INVITE) to 1001@108.61.211.191 with rate limit of 2 calls per second  - After Call answered pause for 20000 ms and Hangup (BYE)
+Send 6 Call (INVITE) to 1001@108.61.211.191 with rate of 2 calls in 1 second ( at 5000 ms and 10000ms it generates call)  - After Call answered pause for 20000 ms and Hangup (BYE)
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2
 ```
