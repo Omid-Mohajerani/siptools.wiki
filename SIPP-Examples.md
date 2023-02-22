@@ -2,7 +2,9 @@
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6
 ```
-Send 6 concurrent Calls (INVITE) to 1001@108.61.211.191 . Pause for 20 seconds after Answer and then hangup (send BYE)
+will generate a maximum of 6 SIP calls to the destination IP address of 108.61.211.191 , each call lasting for 20 seconds. The calls will use the uac scenario and set the From header to 1001.
+
+
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
 | -sd                              |Use a default scenario embedded in sipp |
