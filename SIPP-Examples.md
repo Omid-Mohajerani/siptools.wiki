@@ -1,6 +1,6 @@
 ## Example 1: Using the default UAC scenario to send calls
 ```
-./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6
+./sipp -sd uac -d 20000 -s 1001 108.61.211.191  -m 6
 ```
 will generate a maximum of 6 SIP calls to the destination IP address of 108.61.211.191 , each call lasting for 20 seconds. The calls will use the uac scenario and set the From header to 1001.
 
@@ -21,7 +21,7 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 (target will get a call every 5 seconds)
 
 ```
-./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000
+./sipp -sd uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000
 ```
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
