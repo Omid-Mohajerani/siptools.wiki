@@ -36,8 +36,8 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 ```
 ./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000 -trace_msg -trace_shortmsg -trace_err -trace_screen
 ```
-|      option                      | Description                   |
-|:--------------------------------:|:----------------------------|
+|      option                             | Description                   |
+|:---------------------------------------:|:----------------------------|
 | -trace_msg                             | Displays sent and received SIP messages in <scenario filename>_<pid>_messages.log | 
 | -trace_shortmsg                        | Displays sent and received SIP messages as CSV in <scenario filename>_<pid>_shortmessages.log|
 | -trace_err                             | Trace all unexpected messages in <scenario file name>_<pid>_errors.log. | 
