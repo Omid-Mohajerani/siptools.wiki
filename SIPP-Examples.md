@@ -29,5 +29,19 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 | -rp                              |: Specify the rate period for the call rate.  Default is 1 second and default unit is milliseconds.  This allows you to have n calls every m milliseconds (by using -r n -rp m). Example: -r 7 -rp 2000 ==> 7 calls every 2 seconds.  -r 10 -rp 5s => 10 calls every 5 seconds. |
 
 ![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP02.png?raw=true)
+
+***
+## Example 3: Enabling logs 
+
+```
+./sipp -sd uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000 -trace_msg -trace_shortmsg -trace_err -trace_screen
+```
+|      option                      | Description                   |
+|:--------------------------------:|:----------------------------|
+| -r                              | Set the call rate (in calls per seconds).  | 
+| -rp                              |: Specify the rate period for the call rate.  Default is 1 second and default unit is milliseconds.  This allows you to have n calls every m milliseconds (by using -r n -rp m). Example: -r 7 -rp 2000 ==> 7 calls every 2 seconds.  -r 10 -rp 5s => 10 calls every 5 seconds. |
+
+![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP02.png?raw=true)
+
                       
                         
