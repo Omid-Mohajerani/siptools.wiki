@@ -38,10 +38,11 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 ```
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
-| -r                              | Set the call rate (in calls per seconds).  | 
-| -rp                              |: Specify the rate period for the call rate.  Default is 1 second and default unit is milliseconds.  This allows you to have n calls every m milliseconds (by using -r n -rp m). Example: -r 7 -rp 2000 ==> 7 calls every 2 seconds.  -r 10 -rp 5s => 10 calls every 5 seconds. |
+| -trace_msg                             | Displays sent and received SIP messages in <scenario filename>_<pid>_messages.log | 
+| -trace_shortmsg                        | Displays sent and received SIP messages as CSV in <scenario filename>_<pid>_shortmessages.log|
+| -trace_err                             | Trace all unexpected messages in <scenario file name>_<pid>_errors.log. | 
+| -trace_screen                          | Dump statistic screens in the <scenario_name>_<pid>_screens.log file when quitting SIPp. Useful to get a final status report in background mode|
 
-![](https://github.com/Omid-Mohajerani/siptools/blob/main/SIPP/screenshots/SIPP02.png?raw=true)
 
                       
                         
