@@ -34,7 +34,7 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 ## Example 3: Enabling logs 
 
 ```
-./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000 -trace_msg -trace_shortmsg -trace_err -trace_screen
+./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -trace_msg -trace_shortmsg -trace_err -trace_screen
 ```
 |      option                             | Description                   |
 |:---------------------------------------:|:----------------------------|
