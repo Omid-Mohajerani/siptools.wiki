@@ -1,13 +1,13 @@
 ## Example 1: Using the default UAC scenario to send calls
 ```
-./sipp -sd uac -d 20000 -s 1001 108.61.211.191  -m 6
+./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6
 ```
 will generate a maximum of 6 SIP calls to the destination IP address of 108.61.211.191 , each call lasting for 20 seconds. The calls will use the uac scenario and set the From header to 1001.
 
 
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
-| -sd                              |Use a default scenario embedded in sipp |
+| -sn                              |Use a default scenario (embedded in the SIPp executable) |
 | -d                              |Controls the length of calls. More precisely, this controls the duration of 'pause' instructions in the scenario, if they do not have a 'milliseconds' section. Default value is 0 and default unit is milliseconds|
 | -s                             |Set the username part of the request URI. Default is 'service'. |
 | -m                              |Stop the test and exit when 'calls' calls are processed |
@@ -21,7 +21,7 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 (target will get a call every 5 seconds)
 
 ```
-./sipp -sd uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000
+./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000
 ```
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
@@ -34,7 +34,7 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 ## Example 3: Enabling logs 
 
 ```
-./sipp -sd uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000 -trace_msg -trace_shortmsg -trace_err -trace_screen
+./sipp -sn uac -d 20000 -s 1001 108.61.211.191  -m 6 -r 2 -rp 10000 -trace_msg -trace_shortmsg -trace_err -trace_screen
 ```
 |      option                      | Description                   |
 |:--------------------------------:|:----------------------------|
