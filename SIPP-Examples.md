@@ -38,10 +38,10 @@ Send 6 Calls (INVITE) to 1001@108.61.211.191 with the rate of 2 concurrent calls
 ```
 |      option                             | Description                   |
 |:---------------------------------------:|:----------------------------|
-| -trace_msg                             | Displays sent and received SIP messages in <scenario filename>_<pid>_messages.log | 
-|-trace_shortmsg                        | Displays sent and received SIP messages as CSV in <scenario filename>_<pid>_shortmessages.log|
-| -trace_err                             | Trace all unexpected messages in <scenario file name>_<pid>_errors.log. | 
-| -trace_screen                          | Dump statistic screens in the <scenario_name>_<pid>_screens.log file when quitting SIPp. Useful to get a final status report in background mode|
+| trace_msg                             | Displays sent and received SIP messages in <scenario filename>_<pid>_messages.log | 
+|trace_shortmsg                        | Displays sent and received SIP messages as CSV in <scenario filename>_<pid>_shortmessages.log|
+| trace_err                             | Trace all unexpected messages in <scenario file name>_<pid>_errors.log. | 
+| trace_screen                          | Dump statistic screens in the <scenario_name>_<pid>_screens.log file when quitting SIPp. Useful to get a final status report in background mode|
 
 
                       
