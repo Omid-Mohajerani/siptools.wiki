@@ -1,7 +1,7 @@
 ## Install Pre-requisites
 
 ```
-sudo apt install build-essential libncurses-dev libssl-dev libpcap-dev libnet1 lksctp-tools libsctp-dev
+sudo apt install cmake build-essential libncurses-dev libssl-dev libpcap-dev libnet1 lksctp-tools libsctp-dev
 ```
 ## Download sipp source code and extract it.
 
