@@ -34,3 +34,8 @@ Send an INVITE to 1001 from user SIP User omid and SIP password KqXd1asg4X1q3GN
 ```shell
 sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3GN
 ```
+
+## Adding a header: 
+```shell
+sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3GN -j 'P-Asserted-Identity: Alice <sip:alice@omid.blog>'
+```
