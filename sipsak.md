@@ -42,3 +42,5 @@ sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3
 ```shell
 sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3GN -j 'P-Asserted-Identity: Alice <sip:alice@omid.blog>'
 ```
+## Reading SIP message from the file 
+ -f FILE           the file which contains the SIP message to send
