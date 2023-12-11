@@ -37,6 +37,8 @@ sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3
 -c ---> use the given URI as From in MESSAGE
 
 ## Adding a header: 
+-j STRING         adds additional headers to the request
+
 ```shell
 sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3GN -j 'P-Asserted-Identity: Alice <sip:alice@omid.blog>'
 ```
