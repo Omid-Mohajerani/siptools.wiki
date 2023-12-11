@@ -1,8 +1,7 @@
 
-## usrloc
+## Usrloc Mode
 
--U activates the usrloc mode.
--U switch is used to perform User Location testing. User Location is a fundamental aspect of SIP communication. It involves the registration and tracking of users' locations by a SIP registrar server.
+-U activates the usrloc mode. It is used to perform User Location testing. User Location is a fundamental aspect of SIP communication. It involves the registration and tracking of users' locations by a SIP registrar server.
 
 Send REGISTER
 ```shell
