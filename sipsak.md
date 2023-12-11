@@ -13,7 +13,7 @@ sipsak -vvv -s sip:server_ip
 ```
 -vvv Increase verbosity for detailed output.
 
-## User Location (Register/Unregister):
+## User Location (Register/Unregister) Mode:
 
 -U activates the usrloc mode. It is used to perform User Location testing. User Location is a fundamental aspect of SIP communication. It involves the registration and tracking of users' locations by a SIP registrar server.
 
@@ -24,4 +24,13 @@ sipsak -U -s sip:myusername@206.189.58.17
 Send REGISTER with authentication 
 ```shell
 sipsak -U -a mypass -u myusername -s sip:myusername@206.189.58.17
+```
+
+## INVITE mode
+
+Activates the Invites cycles within the usrloc mode. It should be combined with -U.  In this combination sipsak first registers a user, and then simulates an invitation to this user. First, an Invite is sent, this is replied to with 200 OK, and finally, an ACK is sent.
+
+Send an INVITE to 1001 from user SIP User omid and SIP password KqXd1asg4X1q3GN
+```shell
+sipsak -I  -s sip:1001@server_ip  -c sip:5555@127.0.0.1 -u 5555 -a KqXd1asg4X1q3GN
 ```
