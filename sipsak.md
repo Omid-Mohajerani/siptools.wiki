@@ -1,12 +1,17 @@
 sipsak is a command-line tool used for SIP (Session Initiation Protocol) testing and diagnostics. It is designed to send various requests to a SIP server, allowing users to check the server's response and perform different SIP-related tasks.
 
+## Ping a SIP Server:
+
 ```shell
 sipsak -s sip:server_ip
 ```
 
-## Ping a SIP Server:
-
 This command sends a SIP OPTIONS request to the specified SIP server to check its availability.
+
+```shell
+sipsak -vvv -s sip:server_ip
+```
+-vvv Increase verbosity for detailed output.
 
 ## User Location (Register/Unregister):
 
