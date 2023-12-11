@@ -28,12 +28,13 @@ sipsak -U -a mypass -u myusername -s sip:myusername@206.189.58.17
 
 ## INVITE mode:
 
-Activates the Invites cycles within the usrloc mode. It should be combined with -U.  In this combination sipsak first registers a user, and then simulates an invitation to this user. First, an Invite is sent, this is replied to with 200 OK, and finally, an ACK is sent.
+-I Activates the Invites cycles within the usrloc mode. It should be combined with -U.  In this combination sipsak first registers a user, and then simulates an invitation to this user. First, an Invite is sent, this is replied to with 200 OK, and finally, an ACK is sent.
 
 Send an INVITE to 1001 from user SIP User omid and SIP password KqXd1asg4X1q3GN
 ```shell
 sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3GN
 ```
+-c ---> use the given URI as From in MESSAGE
 
 ## Adding a header: 
 ```shell
