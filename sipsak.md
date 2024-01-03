@@ -32,7 +32,7 @@ sipsak -U -a mypass -u myusername -s sip:myusername@mysipserver
 ```
 example:
 ```shell
-sipsak -U -a mypass -u myusername -s sip:myusername@206.189.58.17
+sipsak -U -a mypass -u myusername -s sip:myusername@207.154.250.98
 ```
 
 ## INVITE mode:
