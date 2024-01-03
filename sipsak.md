@@ -39,7 +39,7 @@ sipsak -U -a mypass -u myusername -s sip:myusername@207.154.250.98
 
 -I Activates the Invites cycles within the usrloc mode. It should be combined with -U.  In this combination sipsak first registers a user, and then simulates an invitation to this user. First, an Invite is sent, this is replied to with 200 OK, and finally, an ACK is sent.
 
-Send an INVITE to 1001 from user SIP User omid and SIP password KqXd1asg4X1q3GN
+Send an INVITE to 6666 from user SIP User 5555 and SIP password bvyd1O2zpaLMpcI
 ```shell
 sipsak -I  -s sip:6666@server_ip  -c sip:5555@127.0.0.1 -u 5555 -a bvyd1O2zpaLMpcI
 ```
