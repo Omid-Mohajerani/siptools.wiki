@@ -19,9 +19,18 @@ sipsak -vvv -s sip:server_ip
 
 Send REGISTER
 ```shell
-sipsak -U -s sip:myusername@206.189.58.17
+sipsak -U -s sip:myusername@mysipserver
 ```
+example
+```shell
+sipsak -U -s sip:5555@207.154.250.98
+```
+
 Send REGISTER with authentication 
+```shell
+sipsak -U -a mypass -u myusername -s sip:myusername@mysipserver
+```
+example:
 ```shell
 sipsak -U -a mypass -u myusername -s sip:myusername@206.189.58.17
 ```
