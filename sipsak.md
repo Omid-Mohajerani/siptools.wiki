@@ -41,7 +41,7 @@ sipsak -U -a mypass -u myusername -s sip:myusername@207.154.250.98
 
 Send an INVITE to 1001 from user SIP User omid and SIP password KqXd1asg4X1q3GN
 ```shell
-sipsak -I  -s sip:1001@server_ip  -c sip:omid@127.0.0.1 -u omid -a KqXd1asg4X1q3GN
+sipsak -I  -s sip:6666@server_ip  -c sip:5555@127.0.0.1 -u 5555 -a bvyd1O2zpaLMpcI
 ```
 -c ---> use the given URI as From in MESSAGE
 
